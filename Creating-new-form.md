@@ -7,3 +7,4 @@
 1. Add new item in EntryType enum and new item in MENU_ACTION_IDS array
 1. Add new item in @OptionsItem for setFormType() in MonitoringActivity
 1. Update bind() in MonitoringEntryListRowPartialView
+1. Update nomenclatures.json and species.json
