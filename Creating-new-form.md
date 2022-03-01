@@ -7,4 +7,4 @@
 * [ ] Add new item in EntryType enum and new item in MENU_ACTION_IDS array
 * [ ] Add new item in @OptionsItem for setFormType() in MonitoringActivity
 * [ ] Update bind() in MonitoringEntryListRowPartialView
-* [ ] Update nomenclatures.json and species.json
+* [ ] Add new item in monitoring_forms and monitoring_form_values in arrays.xml
